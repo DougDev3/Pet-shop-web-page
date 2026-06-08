@@ -1,0 +1,683 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+  }
+
+  
+  /* CONTAINER */
+  .container{
+    max-width:1200px;
+    margin:auto;
+    padding:20px;
+  }
+  
+
+  /* HEADER */
+  .topo{
+    background:#ff9800;
+  }
+  
+  .topo .container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+  }
+  
+  .logo{
+    width:140px;
+    align-items: center;
+    border-radius: 50px;
+  }
+  
+  nav a{
+    margin-left:20px;
+    text-decoration:none;
+    color:#233032;
+    font-weight:600;
+  }
+
+
+
+
+ /* HERO */
+ .hero{
+    height:90vh;
+    background:url("../img/banho-capa.png") center/cover no-repeat;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:right;
+    color:white;
+  }
+  
+  .hero h1{
+    font-size:70px;
+    text-align:left;
+  }
+  
+  .hero p{
+    margin:20px 0;
+    font-size:30px;
+  }
+
+
+   /* BOTÕES */
+   .btn{
+    background:green;
+    padding:5px 20px;
+    color:white;
+    text-decoration:none;
+    border-radius:6px;
+  }
+
+  .btn-outline{
+    border:2px solid white;
+    padding:10px 20px;
+    color:white;
+    margin-left:10px;
+    text-decoration:none;
+  }
+
+
+
+
+   /* SERVIÇOS */
+   .servicos{
+    padding:60px 0;
+    text-align:center;
+    background-color: rgba(81, 172, 152, 0.342);
+  }
+  
+
+
+  .grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+    gap:20px;
+    margin-top:30px;
+  }
+  
+  .card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+  }
+  
+  .card img{
+    width:100%;
+  }
+  
+
+  
+
+
+
+
+   /* CTA */
+   .cta{
+    text-align:center;
+    padding:60px;
+    background:#ff9800;
+  
+  }
+
+
+
+
+  .tabela-precos{
+    background-color: rgba(81, 172, 152, 0.342);
+    /* Garante um espaçamento confortável em cima e embaixo da seção */
+    padding: 80px 0; 
+
+  }
+
+
+
+  .container h2,
+  .container p{
+      text-align:center;
+  }
+
+
+  .preco-card{
+    position: relative;
+    transition: 0.3s;
+}
+
+.preco-card:hover{
+    transform: translateY(-5px);
+}
+
+.preco{
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 25px;
+    background: #ff9800;
+    color: #fff;
+    font-size: 28px;
+    font-weight: 700;
+    border-radius: 30px;
+    box-shadow: 0 4px 10px rgba(0,0,0,.15);
+}
+
+
+.tabela-precos .card{
+    transition: .3s;
+    overflow: hidden;
+}
+
+.tabela-precos .card:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,.15);
+}
+
+.tabela-precos .card img{
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+
+
+
+
+
+/*informações*/
+.dados-contato-container{
+    font-size: 20px;
+    max-width:1800px;
+    margin: auto;
+    text-decoration:solid;
+  
+    height: 240px;
+
+    padding:40px 60px;
+    background:#ff9800;
+    display:flex;
+    justify-content: center;
+    gap: 80px;
+    align-items: flex-start;
+    
+}
+
+.dados-contato-container div{
+    text-align: center;
+    top:40px;
+}
+
+.dados-contato-container div img{
+    width: 100px;
+}
+
+
+
+/* sobre a pagina */
+
+.box-sobre {
+    background-color: rgba(81, 172, 152, 0.342);
+    /* Garante um espaçamento confortável em cima e embaixo da seção */
+    padding: 80px 0; 
+}
+
+.box-sobre-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    
+    /* ATIVA O FLEXBOX: Coloca o texto e a foto lado a lado */
+    display: flex;
+    justify-content: center; /* Centraliza o conjunto na tela */
+    align-items: center;     /* Alinha o texto e a imagem perfeitamente pelo meio */
+    gap: 60px;               /* Cria um espaço fixo e elegante entre o texto e a foto */
+}
+
+.box-sobre-container div {
+    color: #180909;
+    max-width: 500px;       /* Define um limite para o texto não ficar largo demais */
+    text-align: left;       /* Alinhado à esquerda fica mais profissional e fácil de ler */
+}
+
+.box-sobre-container div h1 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 40px;        /* Ajustado para não cortar as linhas de forma estranha */
+    font-weight: 600;
+    line-height: 1.2;
+    margin: 0 0 20px 0;     /* Margem apenas na parte de baixo */
+}
+
+.box-sobre-container div p {
+    font-family: 'Quicksand', sans-serif;
+    font-size: 19px;
+    font-weight: 500;
+    line-height: 1.6;       /* Deixa o texto com uma leitura mais leve */
+    margin: 0 0 25px 0;     /* Margem apenas na parte de baixo */
+}
+
+.box-sobre-container div h3 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 24px;
+    line-height: 1.3;
+    margin: 0;
+    font-weight: 500;
+}
+
+.box-sobre-container img {
+   
+    max-width: 450px;       /* Controla o tamanho máximo da foto na tela */
+    width: 100%;          /* Mantém o preenchimento correto */
+    height: auto;           /* Não deixa a foto do cachorrinho distorcer */
+    border-radius: 30px;    /* Mantém as bordas arredondadas bonitas */
+}
+       
+
+
+
+
+
+
+
+.stars img {
+    width:50px;
+
+}
+
+
+.cards{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    max-width: 980px;
+    margin: 0 auto;
+    grid-gap: 40px;
+    
+
+}
+
+.card .user{
+    width: 100px;
+    height: 100px;
+    margin-bottom: 15px;
+}
+
+
+.galeria{
+    display: flex;
+     overflow-x: scroll;
+     margin: 0 auto 20px auto;
+
+}
+
+.galeria img{
+    width: 250px;
+    margin:10px;
+
+}
+
+.imagem-sombra{
+    box-shadow: 10px 10px 10px #939393;
+}
+
+
+.galeria-container h1{
+    text-align:center;
+    padding:60px;
+    background:#ff9800;
+  
+}
+
+
+
+.depoimentos{
+    background-color: rgba(81, 172, 152, 0.342);
+    /* Garante um espaçamento confortável em cima e embaixo da seção */
+    padding: 80px 0; 
+}
+
+
+
+
+
+.depoimentos h1{
+    display: flex;
+    justify-content: center;
+    margin: 5px 0 5px 0;
+    font-family: verdana;
+    font-size: 40px;
+}
+
+h4{
+    display: flex;
+    justify-content: center;
+    margin: 5px 0 5px 0;
+    font-family: verdana;
+
+}
+
+.card{
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 35px 10px;
+    box-shadow: 6px 6px 10px #00000027;
+
+}
+
+.card h3{
+    font-family:Lucida;
+    margin-bottom: 5px;
+}
+
+.card p{
+    margin-top: 20px ;
+    text-align: center;
+    font-size: 16px;
+    
+}
+
+
+
+.banner-final{
+    background: linear-gradient(135deg, #ff9800, #ff6f00);
+    padding: 80px 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+}
+
+
+.banner-final h1{
+    color: #fff;
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.banner-final p{
+    color: #fff;
+    font-size: 24px;
+    margin-bottom: 30px;
+}
+
+
+
+.box-agendamento{
+    display:flex;
+    justify-content:center;
+}
+
+.box-agendamento a{
+    text-decoration:none;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+.box-agendamento img{
+    width:120px;
+    transition:0.3s;
+}
+
+.box-agendamento img:hover{
+    transform:scale(1.08);
+}
+
+.container-onde-estamos{
+    background-color: rgba(81, 172, 152, 0.342);
+}
+
+.rodape{
+    background-color: rgba(81, 172, 152, 0.342);
+}
+
+.container-rodape{
+    text-align: center;
+    padding: 90px 30px 20px;
+}
+
+
+.text-rodape{
+    padding: 50px 30px 10px;
+}
+
+.text-rodape span{
+    color: #2f86d6;
+}
+
+
+
+
+.whatsapp-float{
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 999;
+
+    width: 70px;
+    height: 70px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #25D366;
+    border-radius: 50%;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+
+    transition: 0.3s;
+}
+
+.whatsapp-float:hover{
+    transform: scale(1.1);
+}
+
+.whatsapp-float img{
+    width: 40px;
+    height: 40px;
+}
+
+
+
+
+/* =========================
+   RESPONSIVIDADE TABLET
+========================= */
+@media (max-width: 1024px){
+
+    .hero h1{
+        font-size: 50px;
+        text-align:center;
+    }
+
+    .hero p{
+        font-size: 24px;
+        text-align:center;
+    }
+
+    .box-sobre-container{
+        flex-direction: column;
+        text-align:center;
+    }
+
+    .box-sobre-container div{
+        max-width:100%;
+        text-align:center;
+    }
+
+    .box-sobre-container img{
+        max-width:400px;
+    }
+
+    .cards{
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .dados-contato-container{
+        gap:30px;
+        padding:30px;
+    }
+
+    iframe{
+        width:100%;
+        height:400px;
+    }
+}
+
+
+/* =========================
+   RESPONSIVIDADE CELULAR
+========================= */
+@media (max-width:768px){
+
+    /* MENU */
+    .topo .container{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    nav{
+        display:flex;
+        flex-direction:column;
+        gap:15px;
+        text-align:center;
+    }
+
+    nav a{
+        margin:0;
+    }
+
+    /* HERO */
+    .hero{
+        height:auto;
+        padding:100px 20px;
+    }
+
+    .hero h1{
+        font-size:40px;
+        text-align:center;
+    }
+
+    .hero p{
+        font-size:22px;
+        text-align:center;
+    }
+
+    .botoes{
+        display:flex;
+        flex-direction:column;
+        gap:15px;
+        align-items:center;
+    }
+
+    /* CONTATOS */
+    .dados-contato-container{
+        flex-direction:column;
+        height:auto;
+        gap:40px;
+    }
+
+    /* SOBRE */
+    .box-sobre-container{
+        flex-direction:column;
+        gap:30px;
+    }
+
+    .box-sobre-container h1{
+        font-size:32px;
+    }
+
+    .box-sobre-container img{
+        max-width:100%;
+    }
+
+    /* SERVIÇOS E PREÇOS */
+    .grid{
+        grid-template-columns:1fr;
+    }
+
+    /* DEPOIMENTOS */
+    .cards{
+        grid-template-columns:1fr;
+        padding:20px;
+    }
+
+    .depoimentos h1{
+        font-size:30px;
+    }
+
+    h4{
+        padding:0 20px;
+        text-align:center;
+    }
+
+    /* BANNER */
+    .banner-final h1{
+        font-size:32px;
+    }
+
+    .banner-final p{
+        font-size:18px;
+    }
+
+    /* MAPA */
+    iframe{
+        width:100%;
+        height:300px;
+    }
+
+    /* WHATSAPP */
+    .whatsapp-float{
+        width:60px;
+        height:60px;
+    }
+
+    .whatsapp-float img{
+        width:35px;
+        height:35px;
+    }
+}
+
+
+/* =========================
+   CELULARES PEQUENOS
+========================= */
+@media (max-width:480px){
+
+    .hero h1{
+        font-size:32px;
+    }
+
+    .hero p{
+        font-size:18px;
+    }
+
+    .btn,
+    .btn-outline{
+        width:100%;
+        text-align:center;
+    }
+
+    .logo{
+        width:110px;
+    }
+
+    .card{
+        padding:20px;
+    }
+
+    .preco{
+        font-size:22px;
+        padding:10px 20px;
+    }
+
+    .banner-final h1{
+        font-size:28px;
+    }
+}
